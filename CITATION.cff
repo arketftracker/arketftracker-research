@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this repository with its revision. The related Zenodo report has a separate DOI."
+title: "ARKETFTRACKER ETF Research Methods"
+authors:
+  - family-names: Jeff
+    orcid: "https://orcid.org/0009-0004-4782-8312"
+version: "1.0"
+repository-code: "https://github.com/RENYVR/arketftracker-research"
+url: "https://arketftracker.com/"

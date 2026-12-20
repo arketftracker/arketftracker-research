@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore portfolio concentration and cross-fund ETF comparisons with clearly labeled synthetic examples.">
+<title>ARKETFTRACKER ETF Portfolio Research Lab</title>
+<style>
+:root{color-scheme:light dark;--bg:#f6f4fb;--card:#fff;--ink:#201936;--muted:#5c536d;--border:#ded7eb;--purple:#5535bd}
+@media(prefers-color-scheme:dark){:root{--bg:#191525;--card:#211b30;--ink:#f3edfc;--muted:#c5bad8;--border:#45395c;--purple:#c5afff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main,footer{max-width:70rem;margin:auto;padding:1.4rem}
+h1{font-size:clamp(1.75rem,4vw,2.75rem);line-height:1.14;margin:.25em 0}
+h2{font-size:1.15rem;margin:.15rem 0 .65rem}
+p{margin:.35rem 0 .8rem}
+a{color:var(--purple);text-underline-offset:.18em}
+.brand{font-weight:750;letter-spacing:.08em;color:var(--purple)}
+.notice{border-left:3px solid var(--purple);padding:.5rem .85rem;background:var(--card)}
+section,details{border:1px solid var(--border);border-radius:.85rem;background:var(--card);padding:1rem;margin-block:1rem}
+fieldset{border:0;margin:0;padding:0}
+legend{font-weight:650;margin-bottom:.4rem}
+select{max-width:100%;font:inherit;padding:.25rem;margin-left:.4rem}
+form{display:flex;flex-wrap:wrap;align-items:center;gap:.85rem 2rem}
+.funds{display:flex;gap:.6rem;flex-wrap:wrap}
+.funds label{cursor:pointer;padding:.25rem;white-space:nowrap}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.8rem;margin:0}
+.metrics div{border:1px solid var(--border);border-radius:.6rem;padding:.75rem}
+dt,.muted{color:var(--muted)}
+dd{margin:0;font-size:1.35rem;font-weight:650}
+table{width:100%;border-collapse:collapse;text-align:left}
+th,td{border-bottom:1px solid var(--border);padding:.45rem .5rem;vertical-align:top}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+.scroll{overflow:auto}
+.bar{height:.38rem;border-radius:1rem;background:var(--purple);margin-top:.2rem}
+summary{cursor:pointer;font-weight:650}
+:focus-visible{outline:2px solid var(--purple);outline-offset:3px}
+</style>
+<main>
+  <header>
+    <div class="brand">ARKETFTRACKER</div>
+    <h1>ETF Portfolio Research Lab</h1>
+    <p>Compare fund holdings, pool positions by security, and measure concentration.</p>
+    <p class="notice"><strong>Synthetic data only.</strong> These examples contain no real trades, holdings, or market prices.</p>
+  </header>
+  <section aria-labelledby="inputs">
+    <h2 id="inputs">Scenario and funds</h2>
+    <form>
+      <label for="date">Observation date <select id="date"></select></label>
+      <fieldset><legend>Funds in the combined portfolio</legend><div id="funds" class="funds"></div></fieldset>
+    </form>
+  </section>
+  <section aria-labelledby="combined">
+    <h2 id="combined">Combined concentration</h2>
+    <div id="results" aria-live="polite"></div>
+  </section>
+  <section aria-labelledby="comparison-heading">
+    <h2 id="comparison-heading">Individual fund comparison</h2>
+    <p class="muted">Each fund uses its own eligible value. The combined portfolio pools values before computing weights.</p>
+    <div id="comparison" class="scroll"></div>
+  </section>
+  <details><summary>Method and data limits</summary>
+    <p>Cash is excluded. Positions are matched by synthetic security ID. Each weight is the position’s eligible value divided by the selected eligible total. Top 5 and Top 10 sum the five and ten largest weights; HHI sums squared fractional weights.</p>
+    <p>February 5 illustrates a missing value in DEMO-B. Unselect DEMO-B to calculate a pool using the other funds. February 6 illustrates a known zero, which does not block the calculation.</p>
+  </details>
+  <noscript><p>Enable JavaScript to change the scenario and calculate metrics.</p></noscript>
+</main>
+<footer>Jeff · <a href="https://arketftracker.com/">ARKETFTRACKER</a> · <a href="https://orcid.org/0009-0004-4782-8312">ORCID</a> · <a href="https://doi.org/10.5281/zenodo.25440038">Research methods report</a></footer>
+<script src="example-data.js"></script>
+<script src="analysis.js"></script>
+<script src="app.js"></script>
+</html>
