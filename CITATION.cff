@@ -5,5 +5,5 @@ authors:
   - family-names: Jeff
     orcid: "https://orcid.org/0009-0004-4782-8312"
 version: "1.0"
-repository-code: "https://github.com/RENYVR/arketftracker-research"
+repository-code: "https://github.com/arketftracker/arketftracker-research"
 url: "https://arketftracker.com/"
