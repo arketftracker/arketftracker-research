@@ -31,7 +31,7 @@ See the [field guide](DATA.md), [CSV](synthetic_holdings.csv) and [calculation c
 
 ## Citation and reuse
 
-Cite Jeff, *ARKETFTRACKER ETF Research Methods*, v1.0, [GitHub](https://github.com/RENYVR/arketftracker-research), with the commit used. See [CITATION.cff](CITATION.cff).
+Cite Jeff, *ARKETFTRACKER ETF Research Methods*, v1.0, [GitHub](https://github.com/arketftracker/arketftracker-research), with the commit used. See [CITATION.cff](CITATION.cff).
 
 Related report — Jeff (2026). *Reading ARK Invest ETF Disclosures: A Guide to Data Quality and Portfolio Concentration*, version 1.0. [Zenodo](https://doi.org/10.5281/zenodo.25440038) · [Community](https://zenodo.org/communities/arketftracker/). The DOI identifies the report only.
 
