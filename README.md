@@ -36,3 +36,6 @@ Cite Jeff, *ARKETFTRACKER ETF Research Methods*, v1.0, [GitHub](https://github.c
 Related report — Jeff (2026). *Reading ARK Invest ETF Disclosures: A Guide to Data Quality and Portfolio Concentration*, version 1.0. [Zenodo](https://doi.org/10.5281/zenodo.25440038) · [Community](https://zenodo.org/communities/arketftracker/). The DOI identifies the report only.
 
 Original documentation and synthetic data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit Jeff, link to the license and identify changes. [MIT](LICENSE) covers the application code in `index.html`, `analysis.js` and `app.js`. Branding, including `brand.png`, trademarks and third-party materials are excluded from both grants.
+
+
+[Research Center](https://arketftracker.com/research) · [Guide to the repository](https://arketftracker.com/research/methods-repository)
